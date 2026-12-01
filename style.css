@@ -1,0 +1,42 @@
+@font-face {
+  font-family: "h2font";
+  src: url("./assets/snore_metal.ttf");
+}
+@font-face {
+  font-family: "titlefont";
+  src: url("./assets/dark_metal.ttf");
+}
+@font-face {
+  font-family: "bodytext";
+  src: url("./assets/metal_shred.ttf");
+}
+body {
+  font-size: 36px;
+   font-family: bodytext;
+   background-color: black;
+   color: white;
+   width: 65ch;
+   margin: auto;
+}
+h1 {
+  font-size: 80px;
+  font-family: titlefont;
+}
+h2 {
+  font-family: h2font;
+  font-size: 42px;
+}
+figure: {
+  text-align: center;
+  margin: 1em 0;
+  width: 100%;
+  }
+img {
+  background: white;
+ display: block;
+  margin: 0 auto;
+  width: 100%;
+  height: 50ch;  
+  filter: url("bw-filter.svg#bw-threshold");
+  object-fit: contain;
+}
