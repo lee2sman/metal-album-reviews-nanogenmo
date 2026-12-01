@@ -10,13 +10,18 @@
   font-family: "bodytext";
   src: url("./assets/metal_shred.ttf");
 }
+@page {
+  size: letter;
+  margin: 15mm;
+  background: black;
+}
 body {
   font-size: 36px;
    font-family: bodytext;
-   background-color: black;
    color: white;
    width: 65ch;
    margin: auto;
+   background: black;
 }
 h1 {
   font-size: 80px;
