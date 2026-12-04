@@ -149,7 +149,7 @@ ourText = {
    'essential',
    'highly',
    'just',
-   'perfectl',
+   'perfectly',
    'clearly',
    'cleverly',
    'fabulous',
